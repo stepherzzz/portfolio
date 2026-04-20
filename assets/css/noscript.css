@@ -1,0 +1,13 @@
+/* CSS for no-script fallback */
+noscript {
+	display: block;
+	background: #ffe6e6;
+	color: #cc0000;
+	padding: 2em;
+	text-align: center;
+	margin: 0;
+}
+
+noscript strong {
+	font-weight: bold;
+}
